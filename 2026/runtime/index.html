@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Agent runtime and SDK — 2026</title>
+<meta name="description" content="The loop, the session, the tool call, the state and the configuration an agent runs on.">
+<link rel="stylesheet" href="../style.css?v=16">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../../">Michael Atamuk</a>
+  <nav>
+    <a href="../">2026</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">Runtime</p>
+    <h1>Agent runtime and SDK</h1>
+    <p class="project-line">What an agent actually is: a loop, a session that carries its state, a tool call,
+    and the configuration that binds them.</p>
+    <p class="project-meta">Core · Python SDK · every other surface starts here</p>
+  </article>
+
+  <pre class="project-code"><code>from openjiuwen.core.foundation.tool import LocalFunction, ToolCard
+from openjiuwen.core.runner import Runner
+from openjiuwen.core.single_agent import AgentCard, ReActAgent, ReActAgentConfig
+
+add = LocalFunction(
+    card=ToolCard(
+        id="add", name="add", description="Add two numbers",
+        input_params={"type": "object",
+                      "properties": {"a": {"type": "number"}, "b": {"type": "number"}},
+                      "required": ["a", "b"]},
+    ),
+    func=lambda a, b: a + b,
+)
+Runner.resource_mgr.add_tool(add)
+
+agent = ReActAgent(card=AgentCard(id="calc", name="calc", description="Adds numbers"))
+agent.configure(
+    ReActAgentConfig()
+    .configure_model_client(provider="...", api_key="...", api_base="...", model_name="...")
+    .configure_prompt_template([{"role": "system", "content": "Use the add tool."}])
+    .configure_max_iterations(5)
+)
+agent.ability_manager.add(add.card)
+
+result = await Runner.run_agent(agent, {"query": "123 + 456"})</code></pre>
+
+  <section class="project-section">
+    <h2>The loop</h2>
+    <p>Two agents, one execution path. <strong>ReActAgent</strong> cycles: reason about the task, choose a tool,
+    call it, read what came back, decide again — until the model stops asking for tools. <strong>WorkflowAgent</strong>
+    runs a graph the developer drew: components in order, with a jump when the intent changes mid-run.
+    A <strong>Runner</strong> drives both, so the queueing, streaming and timeouts behave the same either way.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>The session</h2>
+    <p>One run is one session, and the session is the only thing a component or a tool is handed. It carries
+    the configuration the run started with, the state accumulated so far, the stream that output is written to,
+    the tracer that records it, the interaction channel, and the checkpointer that can save the whole thing.
+    Context travels through the session rather than through globals.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>The tool call</h2>
+    <p>A tool is a card: id, name, description, and a JSON schema for the arguments. The card is what the model
+    sees and what the dispatcher validates against. There are four kinds — a local function, an MCP server
+    over stdio, SSE or streamable HTTP, a service API described by OpenAPI or plain REST, and a form handler.
+    The call is dispatched, the result is written back into the conversation, and the loop takes its next step.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>The state</h2>
+    <p>State is per session and typed: agent state for a single agent, workflow state for a graph. It can be
+    read by key or by prefix, and it is recoverable — the checkpointer is in-memory, persistent or no-op, so an
+    interrupted run resumes from what it already knew instead of starting over. Streaming output is state too:
+    every frame is produced by a component and written through the session's writer.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>The configuration</h2>
+    <p>Configuration arrives in layers: model client (provider, base URL, key, TLS verification), model request
+    (model name and parameters), agent, runner, controller. The operational limits live in the same place — the
+    iteration ceiling, the workflow execute timeout, the first-frame timeout, the stream timeouts — each with an
+    environment variable that overrides it when a deployment needs a different number.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>The SDK</h2>
+    <p>Three objects, in every example from a two-line add tool to a team: a card that identifies the agent,
+    a config that says which model and how hard to try, and the runner that executes it. Tools are registered
+    once on the resource manager and granted to an agent through its ability manager — the same split that
+    lets a plugin add a tool without touching the loop.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>What I did here</h2>
+    <ul class="project-list">
+      <li>Tool calling: the OpenAPI MCP client now reads a tool's parameters correctly, and the REST service
+      tool covers every method a workflow node needs</li>
+      <li>MCP examples for stdio, SSE, streamable HTTP, Playwright and OpenAPI — the reference set the team copies</li>
+      <li>Trace: the ReAct agent writes the exact messages it sends into <code>usage_metadata.prompt</code>, so a
+      trace tool can show the prompt behind any step</li>
+      <li>The harness above it — task loop, rails, tools — all of which run on this runtime</li>
+    </ul>
+  </section>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>This is the part the rest of the year modified. Every rail in <a href="../#group-when-it-fails">When it
+    fails</a> is a check at the edge of this loop; the four component kinds in <a href="../#group-tools">Tools</a>
+    are cards of the shape above; every surface in <a href="../#group-surfaces">Where it is reached</a> begins
+    by opening a session here.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../hopa/">Next: HOPA <i>→</i></a>
+    <a href="../">Back to 2026</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>

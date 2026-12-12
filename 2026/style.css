@@ -301,3 +301,14 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--lin
 .what{flex:1 1 auto;min-width:0}
 .home{flex:0 0 auto;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#857f73;white-space:nowrap}
 @media (max-width:720px){.sub li:has(.home){flex-direction:column;gap:2px}}
+
+/* runtime page: code and index links */
+.sub{scroll-margin-top:84px}
+.project-code{max-width:720px;margin:clamp(20px,3vh,36px) auto;padding:22px 24px;background:#efece4;border:1px solid var(--line);overflow-x:auto;font:13px/1.65 ui-monospace,"Cascadia Mono",Consolas,monospace;color:#3b372e}
+.project-code code{font:inherit}
+.what a{text-decoration:underline;text-decoration-color:rgba(226,69,42,.85);text-decoration-thickness:1px;text-underline-offset:4px}
+.what a:hover{text-decoration-color:var(--accent)}
+.what a:hover strong{color:var(--accent)}
+.project-section a{text-decoration:none;border-bottom:1px solid var(--line)}
+.project-section a:hover{border-color:var(--accent)}
+.project-list code{font-size:.85em;color:var(--ink)}
