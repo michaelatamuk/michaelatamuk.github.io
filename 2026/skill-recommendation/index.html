@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Skill recommendation — 2026</title>
 <meta name="description" content="Give the agent the skills that fit the task, not the whole library.">
-<link rel="stylesheet" href="../style.css?v=20">
+<link rel="stylesheet" href="../style.css?v=22">
 </head>
 <body class="project">
 
@@ -29,19 +29,20 @@
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>A skill library that is always fully loaded costs context and dilutes the choice. I built the step that
-    decides what to surface for the task in front of the agent.</p>
+    <p>Loading the whole skill library uses context and gives the model too many options. I built the step that
+    picks the few skills a task needs.</p>
     <ul class="project-list">
       <li>Selects the skills relevant to the current task instead of loading everything.</li>
-      <li>Came out of the SAGE line and was carried into the runtime as a shipped mechanism, not a research demo.</li>
-      <li>Checked by evaluation: recommending a skill has to make the run better, or it is not worth the context.</li>
+      <li>It comes from the SAGE research and runs in the product, not only in an experiment.</li>
+      <li>Evaluation checks that the recommendation helps: if the run is no better, the skill is not worth the
+      context.</li>
     </ul>
   </section>
 
   <section class="project-section">
     <h2>What it changed</h2>
-    <p>The skill library can grow without every task paying for it. The agent sees the few skills that matter and
-    spends the rest of its context on the work.</p>
+    <p>The library can keep growing without every task loading all of it. The agent sees the few skills that fit,
+    and keeps the rest of the context for the work.</p>
   </section>
 
   <nav class="project-next">

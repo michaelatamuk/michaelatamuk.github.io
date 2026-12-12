@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Agent runtime and SDK — 2026</title>
 <meta name="description" content="What I worked on inside the agent runtime.">
-<link rel="stylesheet" href="../style.css?v=20">
+<link rel="stylesheet" href="../style.css?v=22">
 </head>
 <body class="project">
 
@@ -23,14 +23,15 @@
   <article class="project-head">
     <p class="kicker">Runtime</p>
     <h1>Agent runtime and SDK</h1>
-    <p class="project-line">What I worked on inside the loop every agent runs on.</p>
+    <p class="project-line">What I changed in the runtime: how tools are described, how they are called, and how
+    a step is recorded.</p>
     <p class="project-meta">Core · Python SDK</p>
   </article>
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>I worked on the parts that connect the model to the outside world: how a tool is described to it, how the
-    call is made, and how the step is recorded afterwards.</p>
+    <p>I worked on the tool path: what the model is told about a tool, what happens when it calls one, and what is
+    written down afterwards.</p>
     <ul class="project-list">
       <li>OpenAPI MCP tools now read their parameters correctly.</li>
       <li>The REST service tool covers every method a workflow node needed.</li>
@@ -41,8 +42,8 @@
 
   <section class="project-section">
     <h2>What it changed</h2>
-    <p>A tool can be added without touching the loop, and a run can be explained afterwards without guessing.
-    Both are what the rest of the year builds on.</p>
+    <p>Tools can be added or changed without touching the agent loop, and a step can be read back later instead of
+    guessed at.</p>
   </section>
 
   <nav class="project-next">

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Team verification — 2026</title>
 <meta name="description" content="A reviewer agent scores each teammate's output before the lead combines it.">
-<link rel="stylesheet" href="../style.css?v=20">
+<link rel="stylesheet" href="../style.css?v=22">
 </head>
 <body class="project">
 
@@ -29,20 +29,20 @@
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>A lead agent that reads its teammates' output and merges it is grading its own inputs. I put a review step
-    between the two.</p>
+    <p>Normally the lead agent reads what its teammates produced and merges it, with nothing checking that output
+    first. I added a review step between the two.</p>
     <ul class="project-list">
       <li>A reviewer agent scores each teammate's output on six weighted dimensions.</li>
       <li>The score travels with the output, so a weak contribution stays visible instead of being absorbed.</li>
       <li>The lead consolidates what passed review, not everything it was handed.</li>
-      <li>The step is additive: a team that does not want it runs as before.</li>
+      <li>It is optional: a team can run without it.</li>
     </ul>
   </section>
 
   <section class="project-section">
     <h2>What it changed</h2>
-    <p>In team mode the lead is no longer the only judge, and a bad contribution has somewhere to be caught before
-    it reaches the answer.</p>
+    <p>A teammate's output is checked before the lead uses it, so a weak contribution is caught early instead of
+    being merged.</p>
   </section>
 
   <nav class="project-next">

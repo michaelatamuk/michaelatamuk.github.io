@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Multi-attempt execution and repair — 2026</title>
 <meta name="description" content="Run a task more than once, then keep the attempt that can prove it worked.">
-<link rel="stylesheet" href="../style.css?v=20">
+<link rel="stylesheet" href="../style.css?v=22">
 </head>
 <body class="project">
 
@@ -29,8 +29,8 @@
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>Two mechanisms, one way of choosing. Multi-rollout produces several attempts; best-of-N repair takes a
-    failing one and fixes it. Both end at the same scorer.</p>
+    <p>Two mechanisms, one way of choosing. Multi-rollout makes several attempts; best-of-N repair takes a failing
+    one and fixes it. Both are scored the same way.</p>
     <ul class="project-list">
       <li><strong>Multi-rollout</strong> — N independent attempts, each with its own strategy.</li>
       <li><strong>Best-of-N repair</strong> — a failing run is repaired and re-scored instead of restarted.</li>
@@ -41,8 +41,8 @@
 
   <section class="project-section">
     <h2>What it changed</h2>
-    <p>A task stops being pass or fail on one roll. You can decide how much effort to spend, and the answer you
-    keep is the one that passed the checks.</p>
+    <p>A task is no longer one attempt that either works or does not. You choose how many attempts to spend, and
+    the answer kept is the one that passed the checks.</p>
   </section>
 
   <nav class="project-next">

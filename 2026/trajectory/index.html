@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Trajectory capture — 2026</title>
 <meta name="description" content="Every turn and tool call recorded, scored and kept, so the agent can learn from its own runs.">
-<link rel="stylesheet" href="../style.css?v=20">
+<link rel="stylesheet" href="../style.css?v=22">
 </head>
 <body class="project">
 
@@ -30,20 +30,20 @@
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>Traces already existed as logs for people to read. I turned them into samples for the system: each run is
-    captured in the shape a learner needs, scored, and stored.</p>
+    <p>Runs were already logged so a person could read them afterwards. I changed the format so the system can use
+    them: each run is recorded as a sample, scored, and stored.</p>
     <ul class="project-list">
-      <li>Turns, tool calls, arguments and results captured per run.</li>
-      <li>Samples sent to a judge and scored, so a run carries a verdict and not just a transcript.</li>
-      <li>Kept as an input to online learning, rather than as a file someone opens after the fact.</li>
+      <li>Each run stores its turns, tool calls, arguments and results.</li>
+      <li>A judge model scores each sample, so a run has a score as well as a transcript.</li>
+      <li>The samples feed online learning; they are not only a log for a person.</li>
       <li>Separate from TraceHound: that replays a run for a person, this feeds the next run.</li>
     </ul>
   </section>
 
   <section class="project-section">
     <h2>What it changed</h2>
-    <p>The agent's own history became usable evidence instead of a debugging artefact. What a run did badly can be
-    selected, scored and used.</p>
+    <p>Its own runs became training input. A run that went badly can be selected and scored, instead of only being
+    read.</p>
   </section>
 
   <nav class="project-next">
