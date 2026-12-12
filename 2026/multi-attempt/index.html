@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Multi-attempt execution and repair — 2026</title>
 <meta name="description" content="Run a task more than once, then keep the attempt that can prove it worked.">
-<link rel="stylesheet" href="../style.css?v=18">
+<link rel="stylesheet" href="../style.css?v=19">
 </head>
 <body class="project">
 
@@ -23,19 +23,19 @@
   <article class="project-head">
     <p class="kicker">Core</p>
     <h1>Multi-attempt execution and repair</h1>
-    <p class="project-line">Run the task more than once, then keep the attempt that can prove it worked.</p>
+    <p class="project-line">Two ways to get more than one attempt, and one scorer that decides between them.</p>
     <p class="project-meta">Agent Core · execution</p>
   </article>
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>A single attempt is a single roll of the dice. I changed execution so a task can be tried several times
-    with different strategies, and the result is chosen by evidence rather than by whichever attempt finished first.</p>
+    <p>Two mechanisms, one way of choosing. Multi-rollout produces several attempts; best-of-N repair takes a
+    failing one and fixes it. Both end at the same scorer.</p>
     <ul class="project-list">
-      <li>Multi-rollout: independent attempts, each with its own strategy.</li>
-      <li>Best-of-N repair: a failing run is repaired and re-scored instead of being thrown away.</li>
-      <li>Each candidate is scored by tests passed, diff size and lint errors.</li>
-      <li>The choice between candidates is a gate, not a preference.</li>
+      <li><strong>Multi-rollout</strong> — N independent attempts, each with its own strategy.</li>
+      <li><strong>Best-of-N repair</strong> — a failing run is repaired and re-scored instead of restarted.</li>
+      <li><strong>The scorer they share</strong> — tests passed, diff size, lint errors.</li>
+      <li><strong>The gate</strong> — the highest score wins; nothing is chosen by which attempt finished first.</li>
     </ul>
   </section>
 
