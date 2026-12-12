@@ -295,3 +295,9 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--lin
 .note h2{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
 .note p{max-width:62ch;color:var(--muted);margin-bottom:12px}
 .note p:first-of-type{color:var(--ink);font-size:clamp(18px,1.6vw,22px);line-height:1.45;letter-spacing:-.012em}
+
+/* capability groups: each line names where it lives */
+.sub li:has(.home){display:flex;gap:18px;align-items:baseline;justify-content:space-between}
+.what{flex:1 1 auto;min-width:0}
+.home{flex:0 0 auto;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#857f73;white-space:nowrap}
+@media (max-width:720px){.sub li:has(.home){flex-direction:column;gap:2px}}
