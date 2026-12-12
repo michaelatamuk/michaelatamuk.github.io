@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>2026 — Michael Atamuk</title>
 <meta name="description" content="One year of work on agent harnesses: the runtime, the failure paths, the tools and surfaces, and what was built on top of them.">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
 
@@ -27,75 +27,64 @@
   <section class="part">
     <h2 class="part-title">OpenJiuwen Harness</h2>
 
-    <div class="sub">
-      <h3>What runs the work</h3>
+    <div class="sub" id="group-runtime">
+      <h3>Agent runtime</h3>
+      <p class="sub-note">What both products run on: the loop, the tools it calls, the state it keeps, and what it
+      learns from its own runs.</p>
       <ul>
-        <li><span class="what"><a href="runtime/"><strong>Agent runtime and SDK</strong></a> — the agent loop, sessions, tool calls, state and configuration.</span><span class="home">Core</span></li>
-        <li><span class="what"><a href="multi-attempt/"><strong>Multi-attempt execution and repair</strong></a> — runs a task several ways, scores each result, and keeps the best one.</span><span class="home">Core</span></li>
-        <li><span class="what"><strong>Workflow import and export</strong> — imports n8n workflows, and exports workflows as Python code.</span><span class="home">Studio</span></li>
-        <li><span class="what"><strong>Scheduled triggers</strong> — runs agents on a schedule, from a webhook, or when a watched page changes.</span><span class="home">Studio</span></li>
+        <li><span class="what"><a href="runtime/"><strong>Agent runtime and SDK</strong></a> — the agent loop, sessions, tool calls, state and configuration.</span></li>
+        <li><span class="what"><a href="failure-model/"><strong>Failure model and diagnosis</strong></a> — I read recorded agent sessions, grouped the ways they failed, and turned each group into a fix with a test.</span></li>
+        <li><span class="what"><strong>Reliability rails</strong> — 15 checks that catch the common failures: a forgotten task, a loop, a wrong output path, an exhausted budget.</span></li>
+        <li><span class="what"><strong>Self-healing</strong> — classifies failures and chooses a recovery action, with health monitoring and a check after healing.</span></li>
+        <li><span class="what"><a href="multi-attempt/"><strong>Multi-attempt execution and repair</strong></a> — runs a task several ways, scores each result, and keeps the best one.</span></li>
+        <li><span class="what"><a href="team-verification/"><strong>Team verification</strong></a> — a reviewer agent scores each teammate's output before the lead combines it.</span></li>
+        <li><span class="what"><a href="trajectory/"><strong>Trajectory capture</strong></a> — records every turn and tool call, scores it, and stores it so the agent can learn from its own runs.</span></li>
+        <li><span class="what"><a href="tool-layer/"><strong>Tool layer</strong></a> — MCP servers, REST requests, browser control and FTP/FTPS/SFTP file transfer.</span></li>
+        <li><span class="what"><a href="skill-recommendation/"><strong>Skill recommendation</strong></a> — recommends the skills that fit the task instead of loading the whole library.</span></li>
+        <li><span class="what"><strong>Thalamus</strong> — selects which skills, memory sections and tools enter the context for each query and token budget.</span></li>
+        <li><span class="what"><strong>Self-evolution: SAGE</strong> — skills that learn from their own runs and update themselves.</span></li>
+        <li><span class="what"><strong>SkillForge</strong> — improves a skill offline by testing it against a set of examples.</span></li>
+        <li><span class="what"><strong>SkillTend</strong> — keeps skills and memory up to date while the agent runs.</span></li>
+        <li><span class="what"><strong>SDKs</strong> — client libraries for Python, TypeScript and plain HTTP.</span></li>
+        <li><span class="what"><strong>Plugin architecture</strong> — a design, not built: how to make Agent Core and JiuwenSwarm fully pluggable.</span></li>
       </ul>
     </div>
 
-    <div class="sub" id="group-when-it-fails">
-      <h3>When it fails</h3>
+    <div class="sub" id="group-studio">
+      <h3>Agent Studio</h3>
+      <p class="sub-note">The visual bench: agents, applications and workflows built, configured and debugged by
+      dragging rather than coding.</p>
       <ul>
-        <li><span class="what"><a href="failure-model/"><strong>Failure model and diagnosis</strong></a> — I read recorded agent sessions, grouped the ways they failed, and turned each group into a fix with a test.</span><span class="home">Core</span></li>
-        <li><span class="what"><strong>Reliability rails</strong> — 15 checks that catch the common failures: a forgotten task, a loop, a wrong output path, an exhausted budget.</span><span class="home">JiuwenSwarm</span></li>
-        <li><span class="what"><strong>Self-healing</strong> — classifies failures and chooses a recovery action, with health monitoring and a check after healing.</span><span class="home">Research</span></li>
-        <li><span class="what"><strong>Studio fixes</strong> — fixed plugin cleanup, Docker installs, trigger runs and server errors.</span><span class="home">Studio</span></li>
+        <li><span class="what"><strong>Workflow import and export</strong> — imports n8n workflows, and exports workflows as Python code.</span></li>
+        <li><span class="what"><strong>Plugin marketplace</strong> — where plugins are published and installed, with validation and a CLI to create them.</span></li>
+        <li><span class="what"><strong>MCP plugins</strong> — connects the product to MCP servers and lists the tools they offer.</span></li>
+        <li><span class="what"><strong>REST request component</strong> — sends HTTP requests with every method, validating paths and payloads.</span></li>
+        <li><span class="what"><strong>Browser automation component</strong> — controls a browser: navigation, clicks, form filling, extraction and screenshots.</span></li>
+        <li><span class="what"><strong>File transfer component</strong> — uploads and downloads over FTP, FTPS and SFTP, with authentication and retries.</span></li>
+        <li><span class="what"><strong>Evaluation system</strong> — test suites, automatic scoring and a pass-rate gate before release.</span></li>
+        <li><span class="what"><strong>VibeStudio</strong> — builds a web app from a description, with a live preview.</span></li>
+        <li><span class="what"><strong>Studio fixes</strong> — fixed plugin cleanup, Docker installs, trigger runs and server errors.</span></li>
       </ul>
     </div>
 
-    <div class="sub">
-      <h3>Evidence</h3>
+    <div class="sub" id="group-swarm">
+      <h3>JiuwenSwarm</h3>
+      <p class="sub-note">The product people run day to day: one sentence in, a team of agents carries out the task —
+      from a browser, a terminal or a chat app.</p>
       <ul>
-        <li><span class="what"><a href="team-verification/"><strong>Team verification</strong></a> — a reviewer agent scores each teammate's output before the lead combines it.</span><span class="home">Core</span></li>
-        <li><span class="what"><strong>Evaluation system</strong> — test suites, automatic scoring and a pass-rate gate before release.</span><span class="home">Studio · JiuwenSwarm</span></li>
-        <li><span class="what"><a href="trajectory/"><strong>Trajectory capture</strong></a> — records every turn and tool call, scores it, and stores it so the agent can learn from its own runs.</span><span class="home">Core</span></li>
-        <li><span class="what"><strong>TraceHound</strong> — replays any past session turn by turn, with an AI analysis that explains what went wrong.</span><span class="home">JiuwenSwarm</span></li>
-        <li><span class="what"><strong>Live agent activity</strong> — shows model calls and teammate activity while the agent works.</span><span class="home">JiuwenSwarm</span></li>
-        <li><span class="what"><strong>Usability review</strong> — a review with nine user personas that produced 28 ranked problems.</span><span class="home">JiuwenSwarm</span></li>
-      </ul>
-    </div>
-
-    <div class="sub" id="group-tools">
-      <h3>Tools</h3>
-      <ul>
-        <li><span class="what"><a href="tool-layer/"><strong>Tool layer</strong></a> — MCP servers, REST requests, browser control and FTP/FTPS/SFTP file transfer.</span><span class="home">Core</span></li>
-        <li><span class="what"><strong>MCP plugins</strong> — connects the product to MCP servers and lists the tools they offer.</span><span class="home">Studio</span></li>
-        <li><span class="what"><strong>REST request component</strong> — sends HTTP requests with every method, validating paths and payloads.</span><span class="home">Studio</span></li>
-        <li><span class="what"><strong>Browser automation component</strong> — controls a browser: navigation, clicks, form filling, extraction and screenshots.</span><span class="home">Studio</span></li>
-        <li><span class="what"><strong>File transfer component</strong> — uploads and downloads over FTP, FTPS and SFTP, with authentication and retries.</span><span class="home">Studio</span></li>
-        <li><span class="what"><strong>Plugin marketplace</strong> — where plugins are published and installed, with validation and a CLI to create them.</span><span class="home">Studio</span></li>
-        <li><span class="what"><strong>Plugin architecture</strong> — a design, not built: how to make Agent Core and JiuwenSwarm fully pluggable.</span><span class="home">JiuwenSwarm · design only</span></li>
-      </ul>
-    </div>
-
-    <div class="sub" id="group-surfaces">
-      <h3>Where it is reached</h3>
-      <ul>
-        <li><span class="what"><strong>Connect</strong> — runs the same agent from Telegram, Slack, Discord, WhatsApp, Teams, Email, SMS, the CLI and MCP.</span><span class="home">Channels</span></li>
-        <li><span class="what"><strong>Editor plugins</strong> — plugins for JetBrains and VS Code that share one interface; released in 0.2.8.</span><span class="home">Channels</span></li>
-        <li><span class="what"><strong>SDKs</strong> — client libraries for Python, TypeScript and plain HTTP.</span><span class="home">Channels</span></li>
-        <li><span class="what"><strong>JupyterLab integration</strong> — runs agents and multi-agent teams inside Jupyter notebooks.</span><span class="home">Channels</span></li>
-        <li><span class="what"><strong>Browser extension</strong> — lets the agent read and work with the page you are on.</span><span class="home">Channels</span></li>
-        <li><span class="what"><strong>BeeChat</strong> — a chat bot with a bee mascot, for question-and-answer conversations.</span><span class="home">Channels</span></li>
-        <li><span class="what"><strong>VibeStudio</strong> — builds a web app from a description, with a live preview.</span><span class="home">Channels</span></li>
-      </ul>
-    </div>
-
-    <div class="sub">
-      <h3>What it knows</h3>
-      <ul>
-        <li><span class="what"><a href="skill-recommendation/"><strong>Skill recommendation</strong></a> — recommends the skills that fit the task instead of loading the whole library.</span><span class="home">Core</span></li>
-        <li><span class="what"><strong>Thalamus</strong> — selects which skills, memory sections and tools enter the context for each query and token budget.</span><span class="home">Research</span></li>
-        <li><span class="what"><strong>Self-evolution: SAGE</strong> — skills that learn from their own runs and update themselves.</span><span class="home">Research</span></li>
-        <li><span class="what"><strong>SkillForge</strong> — improves a skill offline by testing it against a set of examples.</span><span class="home">Research</span></li>
-        <li><span class="what"><strong>SkillTend</strong> — keeps skills and memory up to date while the agent runs.</span><span class="home">Research</span></li>
+        <li><span class="what"><strong>Connect</strong> — runs the same agent from Telegram, Slack, Discord, WhatsApp, Teams, Email, SMS, the CLI and MCP.</span></li>
+        <li><span class="what"><strong>Editor plugins</strong> — plugins for JetBrains and VS Code that share one interface; released in 0.2.8.</span></li>
+        <li><span class="what"><strong>Browser extension</strong> — lets the agent read and work with the page you are on.</span></li>
+        <li><span class="what"><strong>JupyterLab integration</strong> — runs agents and multi-agent teams inside Jupyter notebooks.</span></li>
+        <li><span class="what"><strong>BeeChat</strong> — a chat bot with a bee mascot, for question-and-answer conversations.</span></li>
+        <li><span class="what"><strong>Scheduled triggers</strong> — runs agents on a schedule, from a webhook, or when a watched page changes.</span></li>
+        <li><span class="what"><strong>Live agent activity</strong> — shows model calls and teammate activity while the agent works.</span></li>
+        <li><span class="what"><strong>TraceHound</strong> — replays any past session turn by turn, with an AI analysis that explains what went wrong.</span></li>
+        <li><span class="what"><strong>Usability review</strong> — a review with nine user personas that produced 28 ranked problems.</span></li>
       </ul>
     </div>
   </section>
+
 
   <section class="part">
     <h2 class="part-title">On top of it</h2>
