@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Index — Michael Atamuk</title>
+<meta name="description" content="Complete index of work.">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+
+<header class="top">
+  <a class="mark" href="./">Michael Atamuk</a>
+  <nav>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main class="catalog">
+
+  <div class="catalog-head">
+    <h1>Index</h1>
+    <p>The harness first, then what was built on top of it.</p>
+  </div>
+
+  <section class="part">
+    <h2 class="part-title">OpenJiuwen Harness</h2>
+
+    <div class="sub">
+      <h3>Core</h3>
+      <ul>
+        <li><strong>Failure model and diagnosis</strong> — I read recorded agent sessions, grouped the ways they failed, and turned each group into a fix with a test.</li>
+        <li><strong>Agent runtime and SDK</strong> — the agent loop, sessions, tool calls, state and configuration.</li>
+        <li><strong>Multi-attempt execution and repair</strong> — runs a task several ways, scores each result, and keeps the best one.</li>
+        <li><strong>Team verification</strong> — a reviewer agent scores each teammate's output before the lead combines it.</li>
+        <li><strong>Tool layer</strong> — MCP servers, REST requests, browser control and FTP/FTPS/SFTP file transfer.</li>
+        <li><strong>Trajectory capture</strong> — records every turn and tool call, scores it, and stores it so the agent can learn from its own runs.</li>
+        <li><strong>Skill recommendation</strong> — recommends the skills that fit the task instead of loading the whole library.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Studio</h3>
+      <ul>
+        <li><strong>Workflow import and export</strong> — imports n8n workflows, and exports workflows as Python code.</li>
+        <li><strong>Scheduled triggers</strong> — runs agents on a schedule, from a webhook, or when a watched page changes.</li>
+        <li><strong>Plugin marketplace</strong> — where plugins are published and installed, with validation and a CLI to create them.</li>
+        <li><strong>MCP plugins</strong> — connects the product to MCP servers and lists the tools they offer.</li>
+        <li><strong>Browser automation component</strong> — controls a browser: navigation, clicks, form filling, extraction and screenshots.</li>
+        <li><strong>File transfer component</strong> — uploads and downloads over FTP, FTPS and SFTP, with authentication and retries.</li>
+        <li><strong>REST request component</strong> — sends HTTP requests with every method, validating paths and payloads.</li>
+        <li><strong>Evaluation system</strong> — test suites and automatic scoring for workflows and agents.</li>
+        <li><strong>Studio fixes</strong> — fixed plugin cleanup, Docker installs, trigger runs and server errors.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>JiuwenSwarm</h3>
+      <ul>
+        <li><strong>Reliability rails</strong> — 15 checks that catch the common failures: a forgotten task, a loop, a wrong output path, an exhausted budget.</li>
+        <li><strong>Evaluation system</strong> — test suites, automatic scoring and a pass-rate gate before release.</li>
+        <li><strong>TraceHound</strong> — replays any past session turn by turn, with an AI analysis that explains what went wrong.</li>
+        <li><strong>Live agent activity</strong> — shows model calls and teammate activity while the agent works.</li>
+        <li><strong>Usability review</strong> — a review with nine user personas that produced 28 ranked problems.</li>
+        <li><strong>Plugin architecture</strong> — a design, not built: how to make Agent Core and JiuwenSwarm fully pluggable.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Channels</h3>
+      <ul>
+        <li><strong>Editor plugins</strong> — plugins for JetBrains and VS Code that share one interface; released in 0.2.8.</li>
+        <li><strong>Connect</strong> — runs the same agent from Telegram, Slack, Discord, WhatsApp, Teams, Email, SMS, the CLI and MCP.</li>
+        <li><strong>SDKs</strong> — client libraries for Python, TypeScript and plain HTTP.</li>
+        <li><strong>JupyterLab integration</strong> — runs agents and multi-agent teams inside Jupyter notebooks.</li>
+        <li><strong>Browser extension</strong> — lets the agent read and work with the page you are on.</li>
+        <li><strong>BeeChat</strong> — a chat bot with a bee mascot, for question-and-answer conversations.</li>
+        <li><strong>VibeStudio</strong> — builds a web app from a description, with a live preview.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Research</h3>
+      <ul>
+        <li><strong>Self-evolution: SAGE</strong> — skills that learn from their own runs and update themselves.</li>
+        <li><strong>Thalamus</strong> — selects which skills, memory sections and tools enter the context for each query and token budget.</li>
+        <li><strong>Self-healing</strong> — classifies failures and chooses a recovery action, with health monitoring and a check after healing.</li>
+        <li><strong>SkillForge</strong> — improves a skill offline by testing it against a set of examples.</li>
+        <li><strong>SkillTend</strong> — keeps skills and memory up to date while the agent runs.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part">
+    <h2 class="part-title">On top of it</h2>
+
+    <div class="sub">
+      <h3>Phone Personal Agent</h3>
+      <ul>
+        <li><strong>HOPA</strong> — an algorithm that operates real applications, and asks before anything irreversible such as a payment.</li>
+        <li><strong>DigitalMate Web</strong> — an app that uses HOPA to operate devices; runs on web and Android.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Systems</h3>
+      <ul>
+        <li><strong>openJiuwen Works</strong> — takes a bug report, reproduces the bug, fixes it and produces proof that the fix works.</li>
+        <li><strong>Engram</strong> — a private search engine over your own markdown notes.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Layer</h3>
+      <ul>
+        <li><strong>LAIX</strong> — decides whether an agent should wait, ask, act, verify or escalate between a plan and its execution.</li>
+      </ul>
+    </div>
+
+    <div class="sub">
+      <h3>Agentic apps</h3>
+      <ul>
+        <li><strong>CoachMe</strong> — takes a sports video and returns form and footwork findings, with the drills to fix them.</li>
+        <li><strong>TripWise</strong> — plans a trip end to end with several agents working together.</li>
+        <li><strong>GeoResponse</strong> — finds what changed in an area, ranks what matters and writes the assessment with a map.</li>
+        <li><strong>CUE</strong> — plans and rehearses an event before it runs.</li>
+        <li><strong>RECALL</strong> — captures a meeting and keeps every finding tied to its source.</li>
+        <li><strong>RootCause</strong> — takes a failed part and writes the likely cause and the quality report, with evidence.</li>
+        <li><strong>Pattern</strong> — an interview coach that makes the learner prove they understand a pattern.</li>
+        <li><strong>Scout</strong> — finds job roles, explains the fit, drafts the application and prepares the interview.</li>
+        <li><strong>StudyRoom</strong> — a small-group learning room that decides when to wait, hint, ask a peer or call the teacher.</li>
+        <li><strong>TakeTwo</strong> — turns a screen recording into a reproduced bug, a draft fix and a before/after video.</li>
+        <li><strong>Daily Workout</strong> — gives today's training session and adapts it from the logs.</li>
+        <li><strong>Study Guide Maker</strong> — turns study material into a guide, flashcards and a quiz.</li>
+        <li><strong>OpenCode Mobile</strong> — an Android app for operating a self-hosted coding agent from a phone.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="part">
+    <h2 class="part-title">In the field</h2>
+    <div class="sub">
+      <ul>
+        <li><strong>Future of AI 2026</strong> — Tel Aviv: booth, live demos and technical questions; the project gained about 1,900 GitHub stars in two weeks.</li>
+        <li><strong>AAIF working groups</strong> — took part in work on interoperability, evaluation standards and agent architecture.</li>
+        <li><strong>Knowledge base</strong> — 207 AI-engineering questions, each answered twice: the general idea, and how Jiuwen implements it.</li>
+        <li><strong>Agentic briefings</strong> — a monthly summary of the agentic AI industry.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>

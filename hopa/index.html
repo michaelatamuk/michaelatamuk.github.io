@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOPA — Michael Atamuk</title>
+<meta name="description" content="An agentic algorithm that operates real applications.">
+<link rel="stylesheet" href="../style.css?v=10">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../">Michael Atamuk</a>
+  <nav>
+    <a href="../">Index</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">Algorithm</p>
+    <h1>HOPA</h1>
+    <p class="project-line">A personal assistant that operates real applications — not one that tells you
+    what to do.</p>
+    <p class="project-meta">Agentic algorithm · HarmonyOS, Android, Windows · prototype</p>
+  </article>
+
+  <figure class="project-figure phone">
+    <img src="../assets/hopa-home.png" alt="HOPA home on Android">
+    <figcaption>HOPA on Android. One sentence, and it acts.</figcaption>
+  </figure>
+
+  <section class="project-section">
+    <h2>The problem</h2>
+    <p>Assistants answer. They do not act. The last mile of any real task is inside an application: open it,
+    find the control, tap it, read the result, confirm that it landed. That is where a chat assistant stops
+    and a person takes over.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>What I built</h2>
+    <p>An engine that observes the screen, decides the next step and acts: launch, tap, type, read, scroll —
+    then capture again to check the effect instead of assuming it worked. Three clients (HarmonyOS, Android,
+    Windows) over one engine, split into modules whose dependencies run one way.</p>
+    <p>Approval is part of the loop, not an afterthought: anything irreversible — a payment, a send — stops
+    and asks. Every step is recorded, so a run can be replayed and argued with.</p>
+    <ul class="project-list">
+      <li>Observation and action over the real device, with re-capture after each step</li>
+      <li>Approval gate before irreversible actions</li>
+      <li>Run record for every step</li>
+      <li>121 tests on the PC bridge</li>
+      <li>A 62-second demo operating real Bilibili and Weibo sessions</li>
+    </ul>
+  </section>
+
+  <figure class="project-figure phone">
+    <img src="../assets/hopa-chat.png" alt="HOPA chat on Android">
+    <figcaption>The chat is only the surface; the work happens in the apps behind it.</figcaption>
+  </figure>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>HOPA became the team’s playground in the DigitalMate class, and the algorithm underneath
+    <a href="#">DigitalMate Web</a> — the app that puts it in a team’s hands. It was demonstrated at Future
+    of AI 2026, on real applications, on a stage.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../coachme/">Next: CoachMe <i>→</i></a>
+    <a href="../">Back to index</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>

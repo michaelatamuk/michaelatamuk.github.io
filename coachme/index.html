@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoachMe — Michael Atamuk</title>
+<meta name="description" content="A phone video becomes form and footwork coaching, with evidence.">
+<link rel="stylesheet" href="../style.css?v=10">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../">Michael Atamuk</a>
+  <nav>
+    <a href="../">Index</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">App</p>
+    <h1>CoachMe</h1>
+    <p class="project-line">A phone video becomes a coach — with evidence, not adjectives.</p>
+    <p class="project-meta">App on the harness · Creative Apps · approved by management</p>
+  </article>
+
+  <figure class="project-figure">
+    <img src="../assets/coachme-pose.png" alt="CoachMe pose overlay over a table-tennis rally">
+    <figcaption>Pose tracked across a rally; findings carry timestamps, not impressions.</figcaption>
+  </figure>
+
+  <section class="project-section">
+    <h2>The problem</h2>
+    <p>Coaching needs eyes. A player records a session, then waits for a coach to watch it and say what went
+    wrong. The feedback is slow, expensive, and — because it is spoken — hard to compare from one week to
+    the next.</p>
+  </section>
+
+  <section class="project-section">
+    <h2>What I built</h2>
+    <p>An app that samples frames where the body actually moves, separates the player from the background,
+    and computes objective signals: movement per step, upper- and lower-body motion as a footwork proxy, a
+    crouch trend, a rally signal, a map of where the image moved. Two vision passes turn those signals into
+    findings with an evidence timestamp and a confidence, then a report: strengths, issues, drills, one
+    focus, and progress against the previous report.</p>
+    <ul class="project-list">
+      <li>Local only: a video goes in, a report comes out; only the models are called</li>
+      <li>Standard mode is deterministic; Investigator mode lets the model choose what to inspect — and cite
+      the tool that proves it</li>
+      <li>Report states its own limits instead of pretending to measure spin or ball speed</li>
+      <li>Demo videos in English, Hebrew, Chinese and Russian</li>
+    </ul>
+  </section>
+
+  <div class="project-pair">
+    <figure class="project-figure">
+      <img src="../assets/coachme-heatmap.png" alt="CoachMe heatmap">
+      <figcaption>Where the image moved.</figcaption>
+    </figure>
+    <figure class="project-figure">
+      <img src="../assets/coachme-motion.png" alt="CoachMe motion trace">
+      <figcaption>Motion over the session, not a single frame.</figcaption>
+    </figure>
+  </div>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>It was reviewed by management and recognised as a product rather than a demo, and it was the
+    application I demonstrated at Future of AI 2026 — a domain-specific agent with a visible end result,
+    understood in ninety seconds at a stand.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../hopa/">Next: HOPA <i>→</i></a>
+    <a href="../">Back to index</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>
