@@ -313,3 +313,4 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--lin
 .project-section a:hover{border-color:var(--accent)}
 .project-list code{font-size:.85em;color:var(--ink)}
 .project-list strong{color:var(--ink);font-weight:600}
+.project-list + p{margin-top:18px}

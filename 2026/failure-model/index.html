@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Failure model and diagnosis — 2026</title>
 <meta name="description" content="Reading sessions that failed, naming the ways they fail, and turning each into a defect with a test.">
-<link rel="stylesheet" href="../style.css?v=19">
+<link rel="stylesheet" href="../style.css?v=20">
 </head>
 <body class="project">
 
@@ -23,30 +23,32 @@
   <article class="project-head">
     <p class="kicker">Core</p>
     <h1>Failure model and diagnosis</h1>
-    <p class="project-line">Read the sessions that failed, name the ways they fail, and turn each one into a defect
-    with a test.</p>
+    <p class="project-line">I read the sessions where agents failed, found the recurring reasons, and turned each
+    one into a fix with a test.</p>
     <p class="project-meta">Agent Core · diagnosis</p>
   </article>
 
   <section class="project-section">
     <h2>What I did</h2>
-    <p>The starting point was recorded sessions, not opinion. I read production and benchmark runs and found that
-    most failures were operational rather than reasoning failures: the process crashed before the first step, the
-    loop spent its iteration budget repeating itself, a correct answer was written to the wrong path, the goal was
-    lost when the context was compressed.</p>
+    <p>I started from recorded sessions — the full logs of runs that had failed — and read them one by one. Most
+    failures were not the model reasoning badly. They were operational:</p>
     <ul class="project-list">
-      <li>Grouped the failures into classes, each with a trigger that could be reproduced.</li>
-      <li>Turned each class into a defect with a test, instead of a symptom to retry past.</li>
-      <li>Wrote the programme up as an RFC and a requirements analysis, so the changes could be reviewed as one body
-      of work.</li>
-      <li>Held the fixes behind a joint integration branch with a completion-rate gate before merge.</li>
+      <li>the process crashed before it took its first step;</li>
+      <li>the agent repeated the same action until it ran out of iterations;</li>
+      <li>it produced a correct answer but wrote it to the wrong path;</li>
+      <li>the task goal disappeared when the conversation was compressed to fit the context.</li>
     </ul>
+    <p>Each of those became a named defect with a trigger that could be reproduced. I wrote the fix and a test that
+    fails before it and passes after it. Six fixes went into the core runtime, fifteen into JiuwenSwarm — twenty-two
+    pull requests in total.</p>
+    <p>I also wrote the work up as an RFC and a requirements analysis, and kept it on a shared integration branch
+    with a completion-rate check before merge.</p>
   </section>
 
   <section class="project-section">
     <h2>What it changed</h2>
-    <p>Failures became a list of named defects with tests, instead of a general impression that the model was not
-    good enough. Everything in <a href="../#group-when-it-fails">When it fails</a> starts from this list.</p>
+    <p>A failure stopped being "the agent didn't work". Each one had a name, a cause, a fix and a test, so it could
+    be reviewed and closed.</p>
   </section>
 
   <nav class="project-next">
