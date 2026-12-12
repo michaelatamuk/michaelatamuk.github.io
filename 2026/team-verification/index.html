@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Team verification — 2026</title>
+<meta name="description" content="A reviewer agent scores each teammate's output before the lead combines it.">
+<link rel="stylesheet" href="../style.css?v=18">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../../">Michael Atamuk</a>
+  <nav>
+    <a href="../">2026</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">Core</p>
+    <h1>Team verification</h1>
+    <p class="project-line">In team mode, a reviewer scores each teammate before the lead combines them.</p>
+    <p class="project-meta">Agent Core · multi-agent</p>
+  </article>
+
+  <section class="project-section">
+    <h2>What I did</h2>
+    <p>A lead agent that reads its teammates' output and merges it is grading its own inputs. I put a review step
+    between the two.</p>
+    <ul class="project-list">
+      <li>A reviewer agent scores each teammate's output on six weighted dimensions.</li>
+      <li>The score travels with the output, so a weak contribution stays visible instead of being absorbed.</li>
+      <li>The lead consolidates what passed review, not everything it was handed.</li>
+      <li>The step is additive: a team that does not want it runs as before.</li>
+    </ul>
+  </section>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>In team mode the lead is no longer the only judge, and a bad contribution has somewhere to be caught before
+    it reaches the answer.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../trajectory/">Next: Trajectory capture <i>→</i></a>
+    <a href="../">Back to 2026</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>

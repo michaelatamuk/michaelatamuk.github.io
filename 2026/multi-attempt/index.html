@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Multi-attempt execution and repair — 2026</title>
+<meta name="description" content="Run a task more than once, then keep the attempt that can prove it worked.">
+<link rel="stylesheet" href="../style.css?v=18">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../../">Michael Atamuk</a>
+  <nav>
+    <a href="../">2026</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">Core</p>
+    <h1>Multi-attempt execution and repair</h1>
+    <p class="project-line">Run the task more than once, then keep the attempt that can prove it worked.</p>
+    <p class="project-meta">Agent Core · execution</p>
+  </article>
+
+  <section class="project-section">
+    <h2>What I did</h2>
+    <p>A single attempt is a single roll of the dice. I changed execution so a task can be tried several times
+    with different strategies, and the result is chosen by evidence rather than by whichever attempt finished first.</p>
+    <ul class="project-list">
+      <li>Multi-rollout: independent attempts, each with its own strategy.</li>
+      <li>Best-of-N repair: a failing run is repaired and re-scored instead of being thrown away.</li>
+      <li>Each candidate is scored by tests passed, diff size and lint errors.</li>
+      <li>The choice between candidates is a gate, not a preference.</li>
+    </ul>
+  </section>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>A task stops being pass or fail on one roll. You can decide how much effort to spend, and the answer you
+    keep is the one that passed the checks.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../failure-model/">Next: Failure model and diagnosis <i>→</i></a>
+    <a href="../">Back to 2026</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>

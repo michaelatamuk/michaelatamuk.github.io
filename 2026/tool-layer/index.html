@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tool layer — 2026</title>
+<meta name="description" content="One contract for four kinds of tool: MCP servers, REST services, a browser and file transfer.">
+<link rel="stylesheet" href="../style.css?v=18">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../../">Michael Atamuk</a>
+  <nav>
+    <a href="../">2026</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">Core</p>
+    <h1>Tool layer</h1>
+    <p class="project-line">One contract for four kinds of tool: MCP servers, REST services, a browser and file
+    transfer.</p>
+    <p class="project-meta">Agent Core · tools</p>
+  </article>
+
+  <section class="project-section">
+    <h2>What I did</h2>
+    <p>Everything the agent can reach goes through the same tool contract: a card with a schema, a dispatcher, a
+    result. I built and extended the four kinds that sit behind it.</p>
+    <ul class="project-list">
+      <li>MCP: connect to a server, discover its tools and call them — including servers described by OpenAPI.</li>
+      <li>REST: every HTTP method with path and payload validation, so a workflow node maps onto it directly.</li>
+      <li>Browser: navigate, click, fill, extract and screenshot on a real browser.</li>
+      <li>File transfer: FTP, FTPS and SFTP with authentication, retries and connection pooling.</li>
+    </ul>
+  </section>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>A tool is added by describing it, not by changing the loop. The same four appear again as components in
+    Studio, built on this layer.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../skill-recommendation/">Next: Skill recommendation <i>→</i></a>
+    <a href="../">Back to 2026</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Failure model and diagnosis — 2026</title>
+<meta name="description" content="Reading sessions that failed, naming the ways they fail, and turning each into a defect with a test.">
+<link rel="stylesheet" href="../style.css?v=18">
+</head>
+<body class="project">
+
+<header class="top">
+  <a class="mark" href="../../">Michael Atamuk</a>
+  <nav>
+    <a href="../">2026</a>
+    <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a>
+  </nav>
+</header>
+
+<main>
+
+  <article class="project-head">
+    <p class="kicker">Core</p>
+    <h1>Failure model and diagnosis</h1>
+    <p class="project-line">Read the sessions that failed, name the ways they fail, and turn each one into a defect
+    with a test.</p>
+    <p class="project-meta">Agent Core · diagnosis</p>
+  </article>
+
+  <section class="project-section">
+    <h2>What I did</h2>
+    <p>The starting point was recorded sessions, not opinion. I read production and benchmark runs and found that
+    most failures were operational rather than reasoning failures: the process crashed before the first step, the
+    loop spent its iteration budget repeating itself, a correct answer was written to the wrong path, the goal was
+    lost when the context was compressed.</p>
+    <ul class="project-list">
+      <li>Grouped the failures into classes, each with a trigger that could be reproduced.</li>
+      <li>Turned each class into a defect with a test, instead of a symptom to retry past.</li>
+      <li>Wrote the programme up as an RFC and a requirements analysis, so the changes could be reviewed as one body
+      of work.</li>
+      <li>Held the fixes behind a joint integration branch with a completion-rate gate before merge.</li>
+    </ul>
+  </section>
+
+  <section class="project-section">
+    <h2>What it changed</h2>
+    <p>Failures became a list of named defects with tests, instead of a general impression that the model was not
+    good enough. Everything in <a href="../#group-when-it-fails">When it fails</a> starts from this list.</p>
+  </section>
+
+  <nav class="project-next">
+    <a href="../team-verification/">Next: Team verification <i>→</i></a>
+    <a href="../">Back to 2026</a>
+  </nav>
+
+</main>
+
+<footer>
+  <p>Michael Atamuk</p>
+  <p><a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a></p>
+</footer>
+
+</body>
+</html>
