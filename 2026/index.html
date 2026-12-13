@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>2026 — Michael Atamuk</title>
 <meta name="description" content="One year of work on agent harnesses: the runtime, the failure paths, the tools and surfaces, and what was built on top of them.">
-<link rel="stylesheet" href="style.css?v=42">
+<link rel="stylesheet" href="style.css?v=43">
 </head>
 <body>
 
@@ -99,6 +99,10 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
                 <div class="sub" id="group-research">
       <h3>Agentic research</h3>
       <p class="sub-note">What the agent can decide without a person: how it recovers, what it sees, and how its skills improve.</p>
+      <figure class="band natural">
+        <img src="assets/sage-run.png" alt="A SAGE evolution run: a candidate scores 0.95, the gate passes it, and the verdict is a false positive">
+        <figcaption>A run in the SAGE cockpit: the candidate scores 0.95, the gate passes it, and the verdict is a false positive â€” the regression trap that SAGE's per-dimension rule exists to catch.</figcaption>
+      </figure>
       <ul>
         <li><span class="what"><strong>Self-recovery, a recovery loop</strong> — classifies a failure, chooses a recovery action and verifies that it recovered.</span></li>
         <li><span class="what"><strong>Thalamus, a context selector</strong> — scores components offline, then picks the context for each query in under 10 ms.</span></li>
