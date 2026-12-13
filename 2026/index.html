@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>2026 — Michael Atamuk</title>
 <meta name="description" content="One year of work on agent harnesses: the runtime, the failure paths, the tools and surfaces, and what was built on top of them.">
-<link rel="stylesheet" href="style.css?v=35">
+<link rel="stylesheet" href="style.css?v=39">
 </head>
 <body>
 
@@ -50,30 +50,41 @@
         <li><span class="what"><strong>Eased outside development on the runtime</strong> — delivered three clients over the same runtime: Python, TypeScript and a plain HTTP/WebSocket gateway, all exposing the same calls — create an agent, stream its output, keep checkpoints and workspaces. The same calls work in-process or against a server, so outside work starts with one call instead of with learning the internals</span></li>
         
       </ul>
+      <p class="where">lives in <a href="https://github.com/openJiuwen-ai/agent-core" target="_blank" rel="noreferrer">openJiuwen-ai/agent-core</a></p>
     </div>
 
     <div class="sub" id="group-studio">
       <h3>Agent Studio</h3>
             <p class="sub-note">The open-source studio for building agents without the wiring. Agents, applications and
       workflows, assembled and debugged in one place.</p>
+      <figure class="band">
+        <div class="ph"><span>Agent Studio</span><span class="ph-note">screenshot pending</span></div>
+        <figcaption>The visual workspace: agents and workflows assembled, not written.</figcaption>
+      </figure>
       <ul>
         <li><span class="what"><strong>Extended workflow support in Studio</strong> — import workflows from other tools · export a workflow as runnable code · start a workflow without a person: on a timetable, on an incoming request, or when a watched source changes</span></li>
         <li><span class="what"><strong>Added components for outside systems</strong> — connect to services that offer tools · call web APIs, checked before sending · drive a real browser: read, click, type · move files to and from remote servers, with sign-in and retries</span></li>
         <li><span class="what"><strong>Built the plugin marketplace</strong> — publish and install plugins in the product · validation that rejects a broken plugin · a command-line way to create one</span></li>
         <li><span class="what"><strong>Added evaluation to the product</strong> — run test sets against the live agent · score the results automatically · block a release below a pass rate</span></li>
       </ul>
+      <p class="where">lives in <a href="https://github.com/openJiuwen-ai/agent-studio" target="_blank" rel="noreferrer">openJiuwen-ai/agent-studio</a></p>
     </div>
 
     <div class="sub" id="group-swarm">
       <h3>JiuwenSwarm</h3>
                   <p class="sub-note">The open-source agent system that turns intent into a finished result: you describe the task,
       and a team of agents carries it out.</p>
+      <figure class="band">
+        <img src="assets/swarm-session.png" alt="A JiuwenSwarm session">
+        <figcaption>A session in JiuwenSwarm: the task, and what each agent did with it.</figcaption>
+      </figure>
       <ul>
         <li><span class="what"><strong>Brought the agent into the tools people already use</strong> — built the adapters that run the product inside Telegram, Slack, Discord, WhatsApp, Teams, email, SMS, the command line and MCP · built the browser extension that reads the page you are on</span></li>
         <li><span class="what"><strong>Brought the agent into the developer's own workflow</strong> — built the JetBrains and VS Code plugins, so a developer writes code with the agent inside the editor · built the Jupyter integration that runs agents inside a notebook</span></li>
         <li><span class="what"><strong>Built TraceHound — a session replay tool</strong> — replays any past session turn by turn, with an AI analysis that says what went wrong</span></li>
         <li><span class="what"><strong>Built the evaluation system — a release gate</strong> — test suites and automatic scoring, with a pass-rate threshold before release</span></li>
       </ul>
+      <p class="where">lives in <a href="https://github.com/openJiuwen-ai/jiuwenswarm" target="_blank" rel="noreferrer">openJiuwen-ai/jiuwenswarm</a></p>
     </div>
 
                 <div class="sub" id="group-research">
@@ -92,6 +103,11 @@
 
   <section class="part" id="built">
     <h2 class="part-title">Built on the platform</h2>
+    <div class="triptych">
+      <figure><img src="assets/coachme-pose.png" alt="CoachMe"><figcaption>CoachMe</figcaption></figure>
+      <figure><img src="assets/geo-stage.jpg" alt="GeoResponse"><figcaption>GeoResponse</figcaption></figure>
+      <figure><img src="assets/cue-stage.png" alt="CUE"><figcaption>CUE</figcaption></figure>
+    </div>
 
     <div class="sub">
       <h3>Systems</h3>
@@ -164,7 +180,7 @@
 </main>
 
 <footer>
-  <p>Michael Atamuk &middot; <a href="../../">Years</a> &middot; <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub</a> &middot; December 2026</p>
+  <p>Michael Atamuk &middot; <a href="../../">Years</a> &middot; <a href="https://github.com/michaelatamuk" target="_blank" rel="noreferrer">GitHub profile</a> &middot; December 2026</p>
   <p class="credit">Portrait: Shauli Lendner, Studio Art.</p>
 </footer>
 

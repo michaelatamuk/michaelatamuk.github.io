@@ -345,3 +345,22 @@ footer .credit{font-size:12px;color:#8b8578}
 
 /* name above the year */
 .masthead-name{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+/* evidence bands */
+.band{margin:0 0 clamp(30px,5vh,52px)}
+.band img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);background:#efece4}
+.band figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
+.band .ph{aspect-ratio:16/9;border:1px dashed #bdb7a8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.band .ph-note{font-size:10px;letter-spacing:.14em;color:#a29b8e}
+.triptych{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 clamp(30px,5vh,52px)}
+.triptych figure{margin:0}
+.triptych img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);background:#efece4}
+.triptych figcaption{margin-top:8px;font-size:12px;color:var(--muted)}
+@media (max-width:760px){.triptych{grid-template-columns:1fr}}
+.band img{aspect-ratio:auto;height:clamp(220px,30vw,380px)}
+.band .ph{aspect-ratio:auto;height:clamp(180px,22vw,240px)}
+.band{border:0;background:transparent;margin:0 0 clamp(30px,5vh,52px)}
+.band figcaption{padding:0;border-top:0;margin-top:10px}
+.where{margin:14px 0 0;font-size:12px;color:var(--muted)}
+.where a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
+.where a:hover{color:var(--ink);border-color:var(--accent)}
