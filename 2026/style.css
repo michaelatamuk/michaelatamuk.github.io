@@ -371,3 +371,5 @@ footer .credit{font-size:12px;color:#8b8578}
 .band.natural img{height:auto;aspect-ratio:auto;object-fit:contain}
 .part-head.stacked{display:block}
 .part-head.stacked .part-line{margin-top:10px;max-width:70ch}
+.part-head.base{align-items:baseline}
+.triptych figure.contain img{object-fit:contain;background:#efece0}
