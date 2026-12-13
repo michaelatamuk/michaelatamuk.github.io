@@ -379,3 +379,4 @@ footer .credit{font-size:12px;color:#8b8578}
 
 /* products: whole images inside equal frames */
 .triptych.whole img{object-fit:contain;background:#efece0}
+.triptych.whole figure.stretch img{object-fit:fill}
