@@ -121,9 +121,9 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
     <div class="sub">
       <h3>Systems</h3>
       <ul>
-        <li><strong>Works, a software factory</strong> — takes a bug report, reproduces the bug, fixes it and produces proof that the fix works.</li>
+        <li><strong>Works, a software factory</strong> — the bottleneck is verifying a change, not writing it: a report arrives, the failure is reproduced on the current code, the change is built in a disposable copy and released with proof bound to the exact commit.</li>
         <li><strong>Engram, a second brain</strong> — a private search engine over your own markdown notes.</li>
-        <li><strong>LAIX, a decision layer</strong> — decides whether an agent should wait, ask, act, verify or escalate between a plan and its execution.</li>
+        <li><strong>LAIX, Live Decision for AI agents</strong> — sits between a plan and its execution, and decides whether to wait, observe, guide, ask, act, verify or escalate, with a reason code and an audit trail.</li>
       </ul>
     </div>
 
