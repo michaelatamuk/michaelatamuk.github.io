@@ -320,6 +320,6 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--lin
 .part-line{margin:16px 0 clamp(30px,5vh,48px);color:var(--muted);font-size:clamp(15px,1.3vw,17px);line-height:1.5;max-width:62ch}
 
 /* part head: title with its definition beside it */
-.part-head{display:flex;align-items:baseline;gap:clamp(20px,3vw,44px);border-bottom:2px solid var(--ink);padding-bottom:18px;margin:0 0 clamp(20px,3vh,32px)}
+.part-head{display:flex;align-items:center;gap:clamp(20px,3vw,44px);border-bottom:2px solid var(--ink);padding-bottom:18px;margin:0 0 clamp(20px,3vh,32px)}
 .part-head .part-title{border:0;padding:0;margin:0}
 .part-head .part-line{margin:0;flex:1 1 auto;max-width:64ch;font-size:clamp(15px,1.7vw,21px);line-height:1.35}
