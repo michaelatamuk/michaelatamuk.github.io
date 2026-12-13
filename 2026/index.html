@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>2026 — Michael Atamuk</title>
 <meta name="description" content="One year of work on agent harnesses: the runtime, the failure paths, the tools and surfaces, and what was built on top of them.">
-<link rel="stylesheet" href="style.css?v=41">
+<link rel="stylesheet" href="style.css?v=42">
 </head>
 <body>
 
@@ -42,6 +42,15 @@
       <h3>Agent runtime</h3>
                   <p class="sub-note">The open-source runtime for AI agents in Python. Everything between your prompt and a
       running agent — tools, state, streaming — handled.</p>
+      <figure class="band code">
+        <pre><code>from openjiuwen.sdk import Agent, ModelConfig
+
+agent = await Agent.create("researcher", model=ModelConfig.from_env())
+
+async for token in agent.stream("Explain the CAP theorem in one paragraph."):
+    print(token, end="", flush=True)</code></pre>
+        <figcaption>The same runtime, from outside: an agent in four lines, streaming as it answers.</figcaption>
+      </figure>
       <ul>
         <li><span class="what"><strong>Added multi-attempt execution and verification</strong> — the same task tried several ways · a reviewer per teammate · repair instead of restart · no more repeating itself · no more freezing · merge gated on results</span></li>
         <li><span class="what"><strong>Extended the reliability guards</strong> — goal kept out of compression · output format kept in view · output paths kept fixed · remaining attempts shown · warning at 60% and 80% context · start and end of long output · no duplicate tool calls · failed approaches remembered · step back and reconsider · stop retrying a failing verifier · check its own work before saying done · keep working without asking each step · warn when the budget is nearly gone</span></li>
