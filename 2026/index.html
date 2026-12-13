@@ -40,7 +40,7 @@
         <li><span class="what"><strong>Extended tool support in the runtime</strong> — five MCP transports · OpenAPI tools with their full parameter schemas · every HTTP method a workflow needs · the image formats the model accepts · pages that block a direct fetch</span><span class="home">5</span></li>
         <li><span class="what"><strong>Extended run recording and skill selection</strong> — every turn, tool call, argument and result stored as a sample, then scored by a judge · the skills a task needs chosen from the library · skills found outside the built-in set · a start and an end event for every model call · a live view of which worker is doing what · the exact prompt behind every step</span><span class="home">6</span></li>
         <li><span class="what"><strong>Eased outside development on the runtime</strong> — delivered three clients over the same runtime: Python, TypeScript and a plain HTTP/WebSocket gateway, all exposing the same calls — create an agent, stream its output, keep checkpoints and workspaces. The same calls work in-process or against a server, so outside work starts with one call instead of with learning the internals</span><span class="home">3</span></li>
-        <li><span class="what"><strong>Research: agent autonomy</strong> — <strong>Self-recovery</strong>: classify a failure, choose a recovery, verify that it recovered · <strong>Thalamus</strong>: choose what enters the window, per query and per token budget · <strong>SAGE</strong>: a skill that studies its own runs and rewrites itself · <strong>SkillForge</strong>: improve a skill offline against a test set · <strong>SkillTend</strong>: keep skills and memory current while the agent runs</span><span class="home">5</span></li>
+        
       </ul>
     </div>
 
@@ -65,6 +65,14 @@
         <li><span class="what"><strong>Brought the agent into the developer's own workflow</strong> — built the JetBrains and VS Code plugins, so a developer writes code with the agent inside the editor · built the Jupyter integration that runs agents inside a notebook</span><span class="home">2</span></li>
         <li><span class="what"><strong>Built TraceHound — a session replay tool</strong> — replays any past session turn by turn, with an AI analysis that says what went wrong</span><span class="home">1</span></li>
         <li><span class="what"><strong>Built the evaluation system — a release gate</strong> — test suites and automatic scoring, with a pass-rate threshold before release</span><span class="home">1</span></li>
+      </ul>
+    </div>
+
+    <div class="sub" id="group-research">
+      <h3>Research</h3>
+      <p class="sub-note">What the agent can decide without a person: how it recovers, what it sees, and how its skills improve.</p>
+      <ul>
+        <li><span class="what"><strong>Agent autonomy</strong> — <strong>Self-recovery</strong>: classify a failure, choose a recovery, verify that it recovered · <strong>Thalamus</strong>: choose what enters the window, per query and per token budget · <strong>SAGE</strong>: a skill that studies its own runs and rewrites itself · <strong>SkillForge</strong>: improve a skill offline against a test set · <strong>SkillTend</strong>: keep skills and memory current while the agent runs</span><span class="home">5</span></li>
       </ul>
     </div>
   </section>
