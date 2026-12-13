@@ -42,11 +42,11 @@
                   <p class="sub-note">The open-source runtime for AI agents in Python. Everything between your prompt and a
       running agent — tools, state, streaming — handled.</p>
       <ul>
-        <li><span class="what"><strong>Added multi-attempt execution and verification</strong> — the same task tried several ways · a reviewer per teammate · repair instead of restart · no more repeating itself · no more freezing · merge gated on results</span><span class="home">6</span></li>
-        <li><span class="what"><strong>Extended the reliability guards</strong> — goal kept out of compression · output format kept in view · output paths kept fixed · remaining attempts shown · warning at 60% and 80% context · start and end of long output · no duplicate tool calls · failed approaches remembered · step back and reconsider · stop retrying a failing verifier · check its own work before saying done · keep working without asking each step · warn when the budget is nearly gone</span><span class="home">12</span></li>
-        <li><span class="what"><strong>Extended tool support in the runtime</strong> — five MCP transports · OpenAPI tools with their full parameter schemas · every HTTP method a workflow needs · the image formats the model accepts · pages that block a direct fetch</span><span class="home">5</span></li>
-        <li><span class="what"><strong>Extended run recording and skill selection</strong> — every turn, tool call, argument and result stored as a sample, then scored by a judge · the skills a task needs chosen from the library · skills found outside the built-in set · a start and an end event for every model call · a live view of which worker is doing what · the exact prompt behind every step</span><span class="home">6</span></li>
-        <li><span class="what"><strong>Eased outside development on the runtime</strong> — delivered three clients over the same runtime: Python, TypeScript and a plain HTTP/WebSocket gateway, all exposing the same calls — create an agent, stream its output, keep checkpoints and workspaces. The same calls work in-process or against a server, so outside work starts with one call instead of with learning the internals</span><span class="home">3</span></li>
+        <li><span class="what"><strong>Added multi-attempt execution and verification</strong> — the same task tried several ways · a reviewer per teammate · repair instead of restart · no more repeating itself · no more freezing · merge gated on results</span></li>
+        <li><span class="what"><strong>Extended the reliability guards</strong> — goal kept out of compression · output format kept in view · output paths kept fixed · remaining attempts shown · warning at 60% and 80% context · start and end of long output · no duplicate tool calls · failed approaches remembered · step back and reconsider · stop retrying a failing verifier · check its own work before saying done · keep working without asking each step · warn when the budget is nearly gone</span></li>
+        <li><span class="what"><strong>Extended tool support in the runtime</strong> — five MCP transports · OpenAPI tools with their full parameter schemas · every HTTP method a workflow needs · the image formats the model accepts · pages that block a direct fetch</span></li>
+        <li><span class="what"><strong>Extended run recording and skill selection</strong> — every turn, tool call, argument and result stored as a sample, then scored by a judge · the skills a task needs chosen from the library · skills found outside the built-in set · a start and an end event for every model call · a live view of which worker is doing what · the exact prompt behind every step</span></li>
+        <li><span class="what"><strong>Eased outside development on the runtime</strong> — delivered three clients over the same runtime: Python, TypeScript and a plain HTTP/WebSocket gateway, all exposing the same calls — create an agent, stream its output, keep checkpoints and workspaces. The same calls work in-process or against a server, so outside work starts with one call instead of with learning the internals</span></li>
         
       </ul>
     </div>
@@ -56,10 +56,10 @@
             <p class="sub-note">The open-source studio for building agents without the wiring. Agents, applications and
       workflows, assembled and debugged in one place.</p>
       <ul>
-        <li><span class="what"><strong>Extended workflow support in Studio</strong> — import workflows from other tools · export a workflow as runnable code · start a workflow without a person: on a timetable, on an incoming request, or when a watched source changes</span><span class="home">2</span></li>
-        <li><span class="what"><strong>Added components for outside systems</strong> — connect to services that offer tools · call web APIs, checked before sending · drive a real browser: read, click, type · move files to and from remote servers, with sign-in and retries</span><span class="home">4</span></li>
-        <li><span class="what"><strong>Built the plugin marketplace</strong> — publish and install plugins in the product · validation that rejects a broken plugin · a command-line way to create one</span><span class="home">1</span></li>
-        <li><span class="what"><strong>Added evaluation to the product</strong> — run test sets against the live agent · score the results automatically · block a release below a pass rate</span><span class="home">1</span></li>
+        <li><span class="what"><strong>Extended workflow support in Studio</strong> — import workflows from other tools · export a workflow as runnable code · start a workflow without a person: on a timetable, on an incoming request, or when a watched source changes</span></li>
+        <li><span class="what"><strong>Added components for outside systems</strong> — connect to services that offer tools · call web APIs, checked before sending · drive a real browser: read, click, type · move files to and from remote servers, with sign-in and retries</span></li>
+        <li><span class="what"><strong>Built the plugin marketplace</strong> — publish and install plugins in the product · validation that rejects a broken plugin · a command-line way to create one</span></li>
+        <li><span class="what"><strong>Added evaluation to the product</strong> — run test sets against the live agent · score the results automatically · block a release below a pass rate</span></li>
       </ul>
     </div>
 
@@ -68,10 +68,10 @@
                   <p class="sub-note">The open-source agent system that turns intent into a finished result: you describe the task,
       and a team of agents carries it out.</p>
       <ul>
-        <li><span class="what"><strong>Brought the agent into the tools people already use</strong> — built the adapters that run the product inside Telegram, Slack, Discord, WhatsApp, Teams, email, SMS, the command line and MCP · built the browser extension that reads the page you are on</span><span class="home">2</span></li>
-        <li><span class="what"><strong>Brought the agent into the developer's own workflow</strong> — built the JetBrains and VS Code plugins, so a developer writes code with the agent inside the editor · built the Jupyter integration that runs agents inside a notebook</span><span class="home">2</span></li>
-        <li><span class="what"><strong>Built TraceHound — a session replay tool</strong> — replays any past session turn by turn, with an AI analysis that says what went wrong</span><span class="home">1</span></li>
-        <li><span class="what"><strong>Built the evaluation system — a release gate</strong> — test suites and automatic scoring, with a pass-rate threshold before release</span><span class="home">1</span></li>
+        <li><span class="what"><strong>Brought the agent into the tools people already use</strong> — built the adapters that run the product inside Telegram, Slack, Discord, WhatsApp, Teams, email, SMS, the command line and MCP · built the browser extension that reads the page you are on</span></li>
+        <li><span class="what"><strong>Brought the agent into the developer's own workflow</strong> — built the JetBrains and VS Code plugins, so a developer writes code with the agent inside the editor · built the Jupyter integration that runs agents inside a notebook</span></li>
+        <li><span class="what"><strong>Built TraceHound — a session replay tool</strong> — replays any past session turn by turn, with an AI analysis that says what went wrong</span></li>
+        <li><span class="what"><strong>Built the evaluation system — a release gate</strong> — test suites and automatic scoring, with a pass-rate threshold before release</span></li>
       </ul>
     </div>
 
@@ -79,11 +79,11 @@
       <h3>Agentic research</h3>
       <p class="sub-note">What the agent can decide without a person: how it recovers, what it sees, and how its skills improve.</p>
       <ul>
-        <li><span class="what"><strong>Self-recovery, a recovery loop</strong> — classifies a failure, chooses a recovery action and verifies that it recovered.</span><span class="home">1</span></li>
-        <li><span class="what"><strong>Thalamus, a context selector</strong> — scores components offline, then picks the context for each query in under 10 ms.</span><span class="home">1</span></li>
-        <li><span class="what"><strong>SAGE, a skill rewriter</strong> — evolves a skill's text from its own run history, and refuses any version that regresses on a measured dimension.</span><span class="home">1</span></li>
-        <li><span class="what"><strong>SkillForge, an offline optimiser</strong> — evolves one skill against a test set, and deploys it only if it clears a holdout gate.</span><span class="home">1</span></li>
-        <li><span class="what"><strong>SkillTend, an online maintainer</strong> — reviews the running session in the background, updates skills and memory, and retires stale ones.</span><span class="home">1</span></li>
+        <li><span class="what"><strong>Self-recovery, a recovery loop</strong> — classifies a failure, chooses a recovery action and verifies that it recovered.</span></li>
+        <li><span class="what"><strong>Thalamus, a context selector</strong> — scores components offline, then picks the context for each query in under 10 ms.</span></li>
+        <li><span class="what"><strong>SAGE, a skill rewriter</strong> — evolves a skill's text from its own run history, and refuses any version that regresses on a measured dimension.</span></li>
+        <li><span class="what"><strong>SkillForge, an offline optimiser</strong> — evolves one skill against a test set, and deploys it only if it clears a holdout gate.</span></li>
+        <li><span class="what"><strong>SkillTend, an online maintainer</strong> — reviews the running session in the background, updates skills and memory, and retires stale ones.</span></li>
       </ul>
     </div>
   </section>
