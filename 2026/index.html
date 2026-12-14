@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>2026 — Michael Atamuk</title>
 <meta name="description" content="One year of work on agent harnesses: the runtime, the failure paths, the tools and surfaces, and what was built on top of them.">
-<link rel="stylesheet" href="style.css?v=49">
+<link rel="stylesheet" href="style.css?v=50">
 </head>
 <body>
 
@@ -91,7 +91,7 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
       <ul>
         <li><span class="what"><strong>Brought the agent into the tools people already use</strong> — built the adapters that run the product inside Telegram, Slack, Discord, WhatsApp, Teams, email, SMS, the command line and MCP · built the browser extension that reads the page you are on</span></li>
         <li><span class="what"><strong>Brought the agent into the developer's own workflow</strong> — built the JetBrains and VS Code plugins, so a developer writes code with the agent inside the editor · built the Jupyter integration that runs agents inside a notebook</span></li>
-        <li><span class="what"><strong>Built TraceHound — a session replay tool</strong> — replays any past session turn by turn, with an AI analysis that says what went wrong</span></li>
+        <li><span class="what"><strong>Built TraceHound - a session replay tool</strong> - replays any past session turn by turn, with an AI analysis that says what went wrong. <a class="src" href="https://github.com/jiuwencortex/TraceHound" target="_blank" rel="noreferrer">code</a></span></li>
         <li><span class="what"><strong>Built the evaluation system — a release gate</strong> — test suites and automatic scoring, with a pass-rate threshold before release</span></li>
       </ul>
       <p class="where">lives in <a href="https://github.com/openJiuwen-ai/jiuwenswarm" target="_blank" rel="noreferrer">openJiuwen-ai/jiuwenswarm</a></p>
@@ -107,10 +107,11 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
       </div>
       <ul>
         <li><span class="what"><strong>Self-recovery, a recovery loop</strong> — classifies a failure, chooses a recovery action and verifies that it recovered.</span></li>
-        <li><span class="what"><strong>Thalamus, a context selector</strong> — scores components offline, then picks the context for each query in under 10 ms.</span></li>
-        <li><span class="what"><strong>SAGE, a skill rewriter</strong> — evolves a skill's text from its own run history, and refuses any version that regresses on a measured dimension.</span></li>
-        <li><span class="what"><strong>SkillForge, an offline optimiser</strong> — evolves one skill against a test set, and deploys it only if it clears a holdout gate.</span></li>
-        <li><span class="what"><strong>SkillTend, an online maintainer</strong> — reviews the running session in the background, updates skills and memory, and retires stale ones.</span></li>
+        <li><span class="what"><strong>Thalamus, a context selector</strong> — scores components offline, then picks the context for each query in under 10 ms. <a class="src" href="https://github.com/jiuwencortex/Thalamus" target="_blank" rel="noreferrer">code</a></span></li>
+        <li><span class="what"><strong>SAGE, a skill rewriter</strong> — evolves a skill's text from its own run history, and refuses any version that regresses on a measured dimension. <a class="src" href="https://github.com/jiuwencortex/SAGE" target="_blank" rel="noreferrer">code</a></span></li>
+        <li><span class="what"><strong>SkillForge, an offline optimiser</strong> — evolves one skill against a test set, and deploys it only if it clears a holdout gate. <a class="src" href="https://github.com/jiuwencortex/SkillForge" target="_blank" rel="noreferrer">code</a></span></li>
+        <li><span class="what"><strong>SkillTend, an online maintainer</strong> — reviews the running session in the background, updates skills and memory, and retires stale ones. <a class="src" href="https://github.com/jiuwencortex/SkillTend" target="_blank" rel="noreferrer">code</a></span></li>
+        <li><span class="what"><strong>SkillsBench, a skills benchmark</strong> — 84 tasks, five trials each: whether giving an agent a skill actually helps. <a class="src" href="https://github.com/jiuwencortex/skillsbench" target="_blank" rel="noreferrer">code</a></span></li>
       </ul>
     </div>
   </section>
@@ -131,19 +132,19 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
     <div class="sub">
       <h3>Systems</h3>
       <ul>
-        <li><strong>Works, a software factory</strong> — you file a bug, and it comes back fixed, tested and released, with the proof attached.</li>
-        <li><strong>Engram, a second brain</strong> — a private search engine over your own markdown notes.</li>
-        <li><strong>LAIX, a live decision layer for AI agents</strong> — weighs the risk, the promises already made and the person’s attention, then decides: act, wait, or ask.</li>
+        <li><strong>Works, a software factory</strong> — you file a bug, and it comes back fixed, tested and released, with the proof attached. <a class="src" href="https://github.com/michaelatamuk/openjiuwen-works" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>Engram, a second brain</strong> — a private search engine over your own markdown notes. <a class="src" href="https://github.com/michaelatamuk/engram" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>LAIX, a live decision layer for AI agents</strong> — weighs the risk, the promises already made and the person’s attention, then decides: act, wait, or ask. <a class="src" href="https://github.com/michaelatamuk/laix" target="_blank" rel="noreferrer">code</a></li>
       </ul>
     </div>
 
     <div class="sub" id="group-talk">
       <h3>Talk to the agent</h3>
       <ul>
-        <li><strong>HOPA (Hands On Personal Assistant)</strong> — a mobile agentic harness: it runs on the device and operates the applications installed on it.</li>
-        <li><strong>VibeStudio</strong> — turns a written description into working code, with a live preview.</li>
-        <li><strong>OpenCode Mobile</strong> — a mobile app for operating a self-hosted coding agent from a phone.</li>
-        <li><strong>BeeChat</strong> — answers questions in the product's own voice, with a character users recognise.</li>
+        <li><strong>HOPA (Hands On Personal Assistant)</strong> — a mobile agentic harness: it runs on the device and operates the applications installed on it. <a class="src" href="https://github.com/michaelatamuk/hopa" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>VibeStudio</strong> — turns a written description into working code, with a live preview. <a class="src" href="https://github.com/jiuwenchannels/jiuwenswarm-vibestudio" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>OpenCode Mobile</strong> — a mobile app for operating a self-hosted coding agent from a phone. <a class="src" href="https://github.com/michaelatamuk/opencode-mobile" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>BeeChat</strong> — answers questions in the product's own voice, with a character users recognise. <a class="src" href="https://github.com/jiuwenchannels/jiuwenswarm-bee" target="_blank" rel="noreferrer">code</a></li>
         
       </ul>
     </div>
@@ -164,28 +165,28 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
 <div class="sub">
       <h3>Apps that coach</h3>
       <ul>
-        <li><strong>CoachMe</strong> — takes a sports video and returns form and footwork findings, with the drills to fix them.</li>
-        <li><strong>Pattern</strong> — an interview coach that makes the learner prove they understand a pattern.</li>
-        <li><strong>Daily Workout</strong> — gives today's training session and adapts it from the logs.</li>
+        <li><strong>CoachMe</strong> — takes a sports video and returns form and footwork findings, with the drills to fix them. <a class="src" href="https://github.com/jiuwendemos/coachme" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>Pattern</strong> — an interview coach that makes the learner prove they understand a pattern. <a class="src" href="https://github.com/michaelatamuk/pattern" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>Daily Workout</strong> — gives today's training session and adapts it from the logs. <a class="src" href="https://github.com/jiuwendemos/daily-workout" target="_blank" rel="noreferrer">code</a></li>
       </ul>
     </div>
 
     <div class="sub">
       <h3>Apps that analyse</h3>
       <ul>
-        <li><strong>GeoResponse</strong> — finds what changed in an area, ranks what matters and writes the assessment with a map.</li>
-        <li><strong>RECALL</strong> — captures a meeting and keeps every finding tied to its source.</li>
-        <li><strong>RootCause</strong> — takes a failed part and writes the likely cause and the quality report, with evidence.</li>
-        <li><strong>TakeTwo</strong> — turns a screen recording into a reproduced bug, a draft fix and a before/after video.</li>
+        <li><strong>GeoResponse</strong> — finds what changed in an area, ranks what matters and writes the assessment with a map. <a class="src" href="https://github.com/jiuwendemos/georesponse" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>RECALL</strong> — captures a meeting and keeps every finding tied to its source. <a class="src" href="https://github.com/jiuwendemos/recall" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>RootCause</strong> — takes a failed part and writes the likely cause and the quality report, with evidence. <a class="src" href="https://github.com/jiuwendemos/rootcause" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>TakeTwo</strong> — turns a screen recording into a reproduced bug, a draft fix and a before/after video. <a class="src" href="https://github.com/jiuwendemos/taketwo" target="_blank" rel="noreferrer">code</a></li>
       </ul>
     </div>
 
     <div class="sub">
       <h3>Apps that plan</h3>
       <ul>
-        <li><strong>TripWise</strong> — plans a trip end to end with several agents working together.</li>
-        <li><strong>CUE</strong> — plans and rehearses an event before it runs.</li>
-        <li><strong>Scout</strong> — finds job roles, explains the fit, drafts the application and prepares the interview.</li>
+        <li><strong>TripWise</strong> — plans a trip end to end with several agents working together. <a class="src" href="https://github.com/michaelatamuk/tripwise" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>CUE</strong> — plans and rehearses an event before it runs. <a class="src" href="https://github.com/jiuwendemos/cue" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>Scout</strong> — finds job roles, explains the fit, drafts the application and prepares the interview. <a class="src" href="https://github.com/michaelatamuk/scout" target="_blank" rel="noreferrer">code</a></li>
       </ul>
     </div>
 
@@ -193,8 +194,8 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
       <h3>Apps that teach</h3>
       <ul>
         <li><strong>StudyRoom</strong> — a small-group learning room that decides when to wait, hint, ask a peer or call the teacher.</li>
-        <li><strong>Study Guide Maker</strong> — turns study material into a guide, flashcards and a quiz.</li>
-        <li><strong>Knowledge base</strong> — 207 AI-engineering questions, each answered two ways: the concept, and how it is built in practice.</li>
+        <li><strong>Study Guide Maker</strong> — turns study material into a guide, flashcards and a quiz. <a class="src" href="https://github.com/jiuwendemos/study-guide-maker" target="_blank" rel="noreferrer">code</a></li>
+        <li><strong>Knowledge base</strong> — 207 AI-engineering questions, each answered two ways: the concept, and how it is built in practice. <a class="src" href="https://michaelatamuk.github.io/openjiuwen-knowledge/" target="_blank" rel="noreferrer">site</a></li>
       </ul>
     </div>
   </section>
