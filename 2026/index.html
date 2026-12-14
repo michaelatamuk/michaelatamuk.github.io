@@ -100,10 +100,11 @@ async for token in agent.stream("Explain the CAP theorem in one paragraph."):
                 <div class="sub" id="group-research">
       <h3>Agentic research</h3>
       <p class="sub-note">What the agent can decide without a person: how it recovers, what it sees, and how its skills improve.</p>
-      <figure class="band natural">
-        <img src="assets/sage-run.png" alt="A SAGE evolution run: a candidate scores 0.95, the gate passes it, and the verdict is a false positive">
-        <figcaption>A run in the SAGE cockpit: the candidate scores 0.95, the gate passes it, and the verdict is a false positive â€” the regression trap that SAGE's per-dimension rule exists to catch.</figcaption>
-      </figure>
+      <div class="triptych whole">
+        <figure><img src="assets/research-sage.png" alt="SAGE research results: example mode comparison, from Base-Holistic 0.44 to GEPA-Full 0.74"><figcaption>SAGE &middot; mode comparison</figcaption></figure>
+        <figure><img src="assets/research-thalamus.png" alt="Thalamus research protocol: the derived minimum exploration rate falls as Path A already includes a component more often"><figcaption>Thalamus &middot; exploration bound</figcaption></figure>
+        <figure><img src="assets/research-skilltend.png" alt="SkillTend research design: lifecycle thresholds, memory strategies and coverage gaps"><figcaption>SkillTend &middot; lifecycle study</figcaption></figure>
+      </div>
       <ul>
         <li><span class="what"><strong>Self-recovery, a recovery loop</strong> — classifies a failure, chooses a recovery action and verifies that it recovered.</span></li>
         <li><span class="what"><strong>Thalamus, a context selector</strong> — scores components offline, then picks the context for each query in under 10 ms.</span></li>
